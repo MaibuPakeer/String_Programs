@@ -1,0 +1,19 @@
+package strings_programs;
+
+public class OneStringRotationToAnther {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String s1 = "ABCD";
+		String s2 = "CDAB";
+
+		if (s1.length() == s2.length() && (s1 + s1).contains(s2)) {
+
+			System.out.println("Rotation");
+		} else {
+			System.out.println("Not Rotation");
+		}
+
+	}
+
+}
